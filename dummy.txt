@@ -4,3 +4,4 @@ Commit numarasi 3
 Commit numarasi 4
 Commit numarasi 5
 Commit numarasi 6
+Commit numarasi 7
